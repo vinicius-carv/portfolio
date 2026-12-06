@@ -61,6 +61,7 @@ const EN = {
   "proj.mcp-brasil.desc": "MCP server for Brazilian public data: CNPJ, CEP, IBGE and Diário Oficial da União search.",
   "proj.lex-rag.desc": "RAG over Brazil's Constitution and Consumer Code: cites exact articles, checked in code, with metrics.",
   "proj.dou-alerts.desc": "Daily alerts from Brazil's official gazette (DOU) for CNPJs, names and topics, on the web and in the app.",
+  "proj.pncp-price-check.desc": "Reference prices from real public purchases, for price research under Brazil's procurement law (Lei 14.133).",
   "proj.live": "See it live",
   "repo.all": "See all repositories",
   "h.edu": "Education",
