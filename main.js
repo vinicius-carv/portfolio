@@ -62,6 +62,7 @@ const EN = {
   "proj.lex-rag.desc": "RAG over Brazil's Constitution and Consumer Code: cites exact articles, checked in code, with metrics.",
   "proj.dou-alerts.desc": "Daily alerts from Brazil's official gazette (DOU) for CNPJs, names and topics, on the web and in the app.",
   "proj.pncp-price-check.desc": "Reference prices from real public purchases, for price research under Brazil's procurement law (Lei 14.133).",
+  "proj.posto-check.desc": "Each gas station's price next to its ANP inspection and fuel-quality record, so drivers can choose where to fill up.",
   "proj.live": "See it live",
   "repo.all": "See all repositories",
   "h.edu": "Education",
