@@ -42,7 +42,7 @@ const EN = {
   "a11y.reset": "Reset to default",
   "photo.alt": "Photo of Vinícius Carvalho smiling, wearing glasses and a black shirt",
   "h.exp": "Experience",
-  "exp.1.when": "Sep 2023 — present", "exp.1.role": "Full Stack Developer",
+  "exp.1.when": "Sep 2023 — Dec 2026", "exp.1.role": "Full Stack Developer",
   "exp.1.a": "Technical lead of a partnership-management web platform for an international organization: Angular + Spring Boot + MySQL architecture, role-based permissions, certification workflows, a public transparency portal with sensitive-data handling, document export and Spring Boot Admin monitoring.",
   "exp.1.b": "Migrated legal-document indexing services from Liferay modules to standalone Spring Boot services over Oracle, verified for fidelity against the legacy system on real documents.",
   "exp.1.c": "A Liferay portal with a multi-step member sign-up (React + Liferay Objects), migration of the legacy member base, and a React Native (Expo) app published on Google Play and the App Store, with SSO login and a release pipeline.",
